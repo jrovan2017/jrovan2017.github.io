@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#102a43">
+  <title>ROVAN — Compre direto</title>
+  <link rel="icon" type="image/png" href="assets/logo-rovan.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=18-afiliados">
+</head>
+<body class="affiliate-page">
+  <header class="topbar affiliate-topbar">
+    <a class="brand" href="index.html" aria-label="ROVAN, voltar ao início">
+      <img class="brand-logo" src="assets/logo-rovan.png" alt="">
+      <span><strong>ROVAN</strong><small>Casa pronta. Vida tranquila.</small></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="index.html">Loja com instalação</a>
+      <a class="active" href="afiliados.html">Compre direto</a>
+      <a href="parceria.html">Para empresas</a>
+    </nav>
+    <span class="local-preview-badge">SELEÇÃO ROVAN</span>
+  </header>
+
+  <main>
+    <section class="affiliate-hero">
+      <div>
+        <span class="eyebrow">ROVAN • COMPRE DIRETO</span>
+        <h1>Escolha com orientação.<br><em>Compre no Mercado Livre.</em></h1>
+        <p>Uma seleção enxuta de produtos relevantes para comprar sem estoque, usando o nome, o preço e a imagem exibidos pelo próprio anúncio do Mercado Livre.</p>
+        <div class="affiliate-hero-actions">
+          <a class="button primary" href="#produtos">Ver os 25 itens selecionados</a>
+          <a class="button secondary" href="index.html#catalogo">Quero produto + instalação</a>
+        </div>
+      </div>
+      <aside class="affiliate-hero-card">
+        <span>25</span>
+        <strong>itens selecionados</strong>
+        <p>Produtos relevantes, sem repetições desnecessárias e com vendedores previamente avaliados.</p>
+      </aside>
+    </section>
+
+    <section class="affiliate-explainer" aria-label="Como funciona">
+      <article><b>1</b><div><strong>Escolha a categoria</strong><p>Você vê somente a linha selecionada, sem misturar os demais produtos.</p></div></article>
+      <article><b>2</b><div><strong>Confira o anúncio</strong><p>Preço, vendedor, estoque e entrega devem ser confirmados antes da compra.</p></div></article>
+      <article><b>3</b><div><strong>Fale com a ROVAN</strong><p>Se precisar, peça orientação técnica ou uma proposta de instalação separada.</p></div></article>
+    </section>
+
+    <section class="affiliate-catalog" id="produtos">
+      <div class="affiliate-heading">
+        <div>
+          <span class="eyebrow">CATÁLOGO DE REFERÊNCIA</span>
+          <h2>Produtos para comprar direto</h2>
+          <p>Consulta realizada em 12/11/2026. Preços, estoque e frete podem mudar no Mercado Livre.</p>
+        </div>
+        <button class="affiliate-admin-button" type="button" id="toggleEditor" hidden>Editar links</button>
+      </div>
+
+      <aside class="affiliate-warning">
+        <strong>Publicidade e transparência</strong>
+        <p>Esta página contém links de afiliado do Mercado Livre. A ROVAN pode receber uma comissão quando uma compra válida é realizada por esses links, sem alterar o preço pago pelo cliente. Antes da compra, confirme vendedor, nota fiscal, garantia, estoque, frete e prazo.</p>
+      </aside>
+
+      <div class="affiliate-toolbar">
+        <label class="affiliate-search">
+          <span>Buscar produto</span>
+          <input id="affiliateSearch" type="search" placeholder="Ex.: câmera solar, fechadura, portão">
+        </label>
+        <label>
+          <span>Ordenar</span>
+          <select id="affiliateSort">
+            <option value="catalog">Ordem do catálogo</option>
+            <option value="price-asc">Menor preço</option>
+            <option value="price-desc">Maior preço</option>
+            <option value="name">Nome</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="affiliate-categories" id="affiliateCategories" aria-label="Categorias"></div>
+
+      <div class="affiliate-results-head">
+        <p id="affiliateCount">Carregando produtos...</p>
+        <button type="button" id="clearAffiliateFilters">Limpar filtros</button>
+      </div>
+      <div class="affiliate-grid" id="affiliateGrid"></div>
+      <p class="affiliate-empty" id="affiliateEmpty" hidden>Nenhum item encontrado com esses filtros.</p>
+    </section>
+
+    <section class="affiliate-install-cta">
+      <img src="assets/apresentador-rovan-instalacao-loja.png" alt="Técnico da ROVAN">
+      <div>
+        <span class="eyebrow light">PRECISA DE INSTALAÇÃO?</span>
+        <h2>Compre o produto.<br>A ROVAN deixa funcionando.</h2>
+        <p>A instalação é orçada separadamente após a confirmação do modelo, do local e dos materiais necessários.</p>
+      </div>
+      <a class="button accent" href="index.html#catalogo">Solicitar orientação</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand footer-brand"><img class="brand-logo" src="assets/logo-rovan.png" alt=""><span><strong>ROVAN</strong><small>Casa pronta. Vida tranquila.</small></span></div>
+    <p>Publicidade: esta página contém links de afiliado do Mercado Livre.</p>
+    <a class="footer-enterprise-link" href="index.html">Voltar à loja principal</a>
+  </footer>
+
+  <aside class="affiliate-editor" id="affiliateEditor" aria-hidden="true">
+    <div class="affiliate-editor-head">
+      <div><span class="eyebrow">GESTÃO LOCAL</span><h2>Editar links do catálogo</h2></div>
+      <button type="button" id="closeEditor" aria-label="Fechar">×</button>
+    </div>
+    <p>Ative o modo de edição e altere o link diretamente no cartão. As mudanças ficam somente neste navegador.</p>
+    <label class="editor-switch"><input id="editMode" type="checkbox"><span>Permitir edição dos links</span></label>
+    <div class="affiliate-editor-actions">
+      <button type="button" id="exportAffiliateData">Exportar catálogo em JSON</button>
+      <button type="button" id="restoreAffiliateData">Restaurar dados originais</button>
+    </div>
+  </aside>
+  <div class="affiliate-editor-backdrop" id="editorBackdrop" hidden></div>
+  <div class="toast" id="affiliateToast" role="status" aria-live="polite"></div>
+
+  <script src="afiliados-data.js?v=71-exatos-local"></script>
+  <script src="afiliados.js?v=71-exatos-local"></script>
+</body>
+</html>
