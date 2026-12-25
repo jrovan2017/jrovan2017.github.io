@@ -1,432 +1,189 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ROVAN: diagnóstico, fornecimento e instalação de soluções para deixar sua casa ou empresa pronta, organizada e segura.">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#102a43">
-  <meta property="og:locale" content="pt_BR">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="ROVAN — Você explica. A gente resolve.">
-  <meta property="og:description" content="Soluções sob medida, instalação profissional e compra direta orientada para sua casa ou empresa.">
-  <meta property="og:url" content="https://jrovan2017.github.io/">
-  <meta property="og:image" content="https://jrovan2017.github.io/assets/logo-rovan.png">
-  <title>ROVAN — Sua casa pronta e protegida</title>
-  <link rel="icon" type="image/png" href="assets/logo-rovan.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=18-solucoes">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="description" content="Você escolhe. ROVAN instala. Produtos, instalações, segurança eletrônica e automação no Vale dos Sinos e região.">
+<meta name="theme-color" content="#092e50">
+<link rel="icon" type="image/png" href="assets/logo-rovan.png">
+<link rel="canonical" href="https://rovaninstala.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ROVAN — Você escolhe. ROVAN instala.">
+<meta property="og:description" content="Escolha seus produtos e conte com a ROVAN para instalar. Conforto, segurança e praticidade para sua casa ou empresa.">
+<meta property="og:url" content="https://rovaninstala.com.br/">
+<meta property="og:image" content="https://rovaninstala.com.br/assets/logo-rovan.png">
+<title>ROVAN — Você escolhe. ROVAN instala.</title>
+<style>
+:root{--navy:#092e50;--deep:#06233e;--blue:#126397;--accent:#0d77ad;--text:#182b3d;--muted:#526779;--line:#d9e5ed;--paper:#fff;--bg:#f3f7fa;--radius:20px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid #59b6eb;outline-offset:4px}
+img{max-width:100%;display:block}
+button,a{touch-action:manipulation}
+.preview{background:#e4f0f7;color:#234761;text-align:center;font-size:12px;font-weight:650;padding:6px 16px}
+.header{background:#fff;border-bottom:1px solid var(--line)}
+.nav{max-width:1190px;margin:auto;padding:16px 24px;display:flex;align-items:center;gap:24px;justify-content:space-between}
+.brand{display:flex;gap:12px;align-items:center;flex-shrink:0}
+.brand-logo{width:48px;height:48px;object-fit:contain}
+.brand strong{font-size:25px;letter-spacing:1px;line-height:1.05;display:block;color:var(--navy)}
+.brand small{display:block;color:var(--muted);font-size:12px;margin-top:4px;font-weight:500}
+.navlinks{display:flex;align-items:center;gap:22px;font-size:13px;font-weight:650}
+.navlinks a:hover{color:var(--accent)}
+.action{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;padding:12px 17px;background:var(--navy);color:white;font-size:13px;font-weight:700;line-height:1.3;cursor:pointer}
+.action:hover{background:var(--blue)}
+.shell{max-width:1190px;margin:auto;padding:0 24px}
+.hero{margin:26px 0 34px;background:var(--navy);color:#fff;border-radius:var(--radius);padding:42px 46px;display:grid;grid-template-columns: minmax(0,1.12fr) minmax(240px,.88fr);align-items:center;gap:36px;overflow:hidden;min-height:278px;position:relative}
+.hero h1{font-size:clamp(34px,4vw,59px);letter-spacing:-2px;line-height:1.03;margin:0 0 15px;max-width:640px}
+.hero h1 span{color:#9bdbff}
+.hero p{max-width:530px;color:#d7e6f2;font-size:17px;margin:0 0 23px}
+.hero .action{background:white;color:var(--navy)}
+.hero .action:hover{background:#d6edf9}
+.hero-visual{height:235px;background:#204e6e;border:1px solid #43718f;border-radius:15px;overflow:hidden;display:grid;align-items:stretch}
+.hero-visual img{width:100%;height:100%;object-fit:cover;object-position:center}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin:0 0 16px;gap:18px}
+.section-head h2{font-size:clamp(23px,2.8vw,32px);letter-spacing:-.75px;line-height:1.1;margin:0;color:var(--navy)}
+.section-head p{color:var(--muted);font-size:14px;margin:5px 0 0}
+.area-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.area-card{background:white;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;min-width:0}
+.area-card:hover{transform:translateY(-4px);box-shadow:0 14px 28px #0e3e6017}
+.visual{height:142px;overflow:hidden;background:#dcebf3}
+.visual img{width:100%;height:100%;object-fit:cover;object-position:center}
+.area-card:nth-child(4) .visual img{object-fit:contain;object-position:center top}
+.card-content{padding:19px;display:flex;flex:1;flex-direction:column;gap:8px}
+.card-content h3{font-size:21px;line-height:1.12;letter-spacing:-.5px;margin:0;color:var(--navy)}
+.card-content p{font-size:14px;color:var(--muted);margin:0;flex:1}
+.card-cta{color:var(--blue);font-weight:750;font-size:14px;margin-top:8px;display:flex;justify-content:space-between;align-items:center}
+.card-cta span{font-size:20px}
+.bottom-action{margin:27px 0 40px;padding:22px 26px;display:flex;gap:18px;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--line);border-radius:15px}
+.bottom-action h3{font-size:19px;margin:0;color:var(--navy)}
+.bottom-action p{color:var(--muted);font-size:14px;margin:4px 0 0}
+.area-page{padding-top:26px}
+.crumb{font-size:14px;color:var(--blue);font-weight:650;display:inline-block;margin-bottom:18px}
+.area-intro{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:center;background:white;border:1px solid var(--line);border-radius:var(--radius);padding:30px;margin-bottom:26px}
+.area-intro h1{font-size:clamp(32px,5vw,48px);line-height:1.03;letter-spacing:-1.4px;color:var(--navy);margin:0 0 12px}
+.area-intro p{margin:0;max-width:650px;color:var(--muted)}
+.area-intro .visual{height:180px;border-radius:12px}
+.category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:28px}
+.category{padding:21px;background:#fff;border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;gap:10px;min-height:145px}
+.category:hover{border-color:var(--accent)}
+.category h3{margin:0;color:var(--navy);font-size:19px;letter-spacing:-.3px}
+.category p{color:var(--muted);font-size:14px;margin:0;flex:1}
+.category strong{color:var(--blue);font-size:14px}
+.method-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:35px}
+.method{background:#e6f1f8;border-radius:14px;padding:23px}
+.method h3{font-size:18px;line-height:1.2;color:var(--navy);margin:0 0 8px}
+.method p{font-size:14px;margin:0;color:var(--muted)}
+.method a{display:inline-block;margin-top:16px;font-weight:700;font-size:14px;color:var(--blue)}
+.partner{padding:32px;background:#fff;border:1px solid var(--line);border-radius:14px;margin:17px 0 35px}
+.partner p{color:var(--muted)}
+.footer{padding:25px 0;background:var(--deep);color:#d9e9f3;font-size:13px}
+.footer .shell{display:flex;align-items:center;justify-content:space-between;gap:25px}
+.footer strong{display:block;color:white;font-size:18px;letter-spacing:.8px}
+.footer small{display:block;color:#bcd4e4;font-size:12px;margin-top:4px}
+[hidden]{display:none!important}
+@media(max-width:1040px){.navlinks{display:none}.area-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:34px;gap:24px}.hero-visual{height:220px}.visual{height:185px}.area-intro{grid-template-columns:1fr 230px}}
+@media(max-width:650px){.shell,.nav{padding-inline:16px}.nav{gap:12px;padding-block:12px}.brand strong{font-size:21px}.brand-logo{width:38px;height:38px}.brand small{font-size:10px}.nav>.action{font-size:12px;padding:11px 12px}.hero{margin:17px 0 26px;padding:26px;grid-template-columns:1fr;gap:16px;min-height:unset}.hero h1{letter-spacing:-1px}.hero p{font-size:15px}.hero-visual{height:170px}.area-grid{gap:11px}.visual{height:105px}.card-content{padding:14px;gap:6px}.card-content h3{font-size:17px}.card-content p,.card-cta{font-size:12px}.bottom-action{align-items:flex-start;flex-direction:column;padding:20px}.area-intro{grid-template-columns:1fr;padding:22px;gap:18px}.area-intro .visual{height:150px}.category-grid,.method-grid{grid-template-columns:1fr}.category{min-height:unset;padding:19px}.footer .shell{flex-direction:column;align-items:flex-start;gap:9px}.section-head{align-items:flex-start}.section-head p{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.hero-visual{height:auto!important;aspect-ratio:16/9;background:var(--deep)}
+.hero-visual video,.fan-campaign video{display:block;width:100%;height:100%;object-fit:contain;background:var(--deep)}
+.fan-campaign{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:center;margin:34px 0;background:white;border:1px solid var(--line);border-radius:20px;padding:26px}
+.fan-campaign video{height:auto;aspect-ratio:16/9;border-radius:12px}
+.fan-campaign h2{font-size:clamp(25px,3vw,34px);line-height:1.12;letter-spacing:-.8px;color:var(--navy);margin:8px 0 16px}
+.fan-campaign p{color:var(--muted);margin:0 0 16px}
+.eyebrow{font-size:14px;font-weight:750;color:var(--blue);letter-spacing:1px}
+.navlinks,.action{font-size:14px}.brand small{font-size:14px}
+@media(max-width:750px){.fan-campaign{grid-template-columns:1fr;padding:22px;gap:22px}.nav{flex-wrap:wrap}.nav>.action{font-size:14px}.brand small{font-size:12px}.card-content p,.card-cta{font-size:14px}.section-head p{font-size:14px}}
+</style>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#inicio" aria-label="ROVAN, início">
-      <img class="brand-logo" src="assets/logo-rovan.png" alt="">
-      <span><strong>ROVAN</strong><small>Casa pronta. Vida tranquila.</small></span>
-    </a>
-    <nav aria-label="Navegação principal">
-      <a href="#inicio">Início</a>
-      <a href="#catalogo">Soluções</a>
-      <a href="#como-funciona">Como funciona</a>
-      <a href="afiliados.html">Compre direto</a>
-      <a href="parceria.html">Para empresas</a>
-    </nav>
-    <button class="cart-button" id="openCart" type="button" aria-label="Abrir carrinho" hidden>
-      <span>Carrinho</span><b id="cartCount">0</b>
-    </button>
-    <button class="solution-nav-cta" type="button" data-open-survey data-survey-type="Instalação de produto já comprado">Pedir orientação</button>
-  </header>
 
-  <main>
-    <section class="hero" id="inicio">
-      <div class="hero-copy">
-        <span class="eyebrow">VOCÊ EXPLICA. A ROVAN RESOLVE.</span>
-        <h1>Sua necessidade.<br><em>Nossa solução.</em></h1>
-        <p>Conte o que precisa. A ROVAN orienta, define os materiais e entrega tudo instalado, configurado e funcionando.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#catalogo">Encontrar minha solução</a>
-          <button class="button secondary" type="button" data-open-survey data-survey-type="Instalação de produto já comprado">Já comprei e quero instalar</button>
-        </div>
-        <div class="trust-row" aria-label="Diferenciais">
-          <span>✓ Diagnóstico orientado</span>
-          <span>✓ Material compatível com o local</span>
-          <span>✓ Materiais definidos sob medida</span>
-          <span>✓ Atendimento no Vale dos Sinos e região</span>
-        </div>
-      </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="house-card">
-          <div class="house-roof"></div>
-          <div class="house-body">
-            <div class="window"><i></i><i></i><i></i><i></i></div>
-            <div class="door"></div>
-            <span class="camera">●</span>
-          </div>
-          <span class="signal s1"></span><span class="signal s2"></span><span class="signal s3"></span>
-        </div>
-        <div class="floating-tag tag-one"><span>◉</span> Casa nova e segura</div>
-        <div class="floating-tag tag-two"><span>⌂</span> Tudo instalado</div>
-      </div>
-    </section>
+<header class="header"><div class="nav">
+<a class="brand" href="#inicio"><img class="brand-logo" src="assets/logo-rovan.png" alt="" onerror="this.hidden=true"><span><strong>ROVAN</strong><small>Você escolhe. ROVAN instala.</small></span></a>
+<nav class="navlinks" aria-label="Áreas da ROVAN"><a href="#primeira-mudanca">Primeira Mudança</a><a href="#seguranca">Segurança</a><a href="#automacao">Automação</a><a href="#parceiros">Parceiros</a></nav>
+<a class="action" href="https://wa.me/5551995607385?text=Ol%C3%A1%2C%20ROVAN%21%20Gostaria%20de%20solicitar%20uma%20instala%C3%A7%C3%A3o.%20Podemos%20conversar%20sobre%20o%20produto%20e%20o%20local%3F" target="_blank" rel="noopener">Pedir instalação</a>
+</div></header>
+<main class="shell">
+<div data-page="inicio">
+  <section class="hero">
+    <div><h1>Você escolhe.<br><span>ROVAN instala.</span></h1><p>Produtos e serviços para deixar sua casa ou empresa pronta, segura e funcionando.</p></div>
+    <div class="hero-visual"><video controls playsinline preload="none" poster="assets/rovan-como-funciona-poster.jpg?v=5" aria-label="Você escolhe. ROVAN instala. Conheça a proposta da ROVAN"><source src="assets/rovan-como-funciona.mp4?v=5" type="video/mp4">Seu navegador não consegue reproduzir este vídeo.</video></div>
+  </section>
+  <div class="section-head"><div><h2>O que você precisa?</h2><p>Escolha uma área para conhecer os produtos e serviços.</p></div></div>
+  <section class="area-grid" aria-label="Áreas de atendimento">
+    <a class="area-card" href="#primeira-mudanca"><div class="visual"><img src="assets/apresentador-rovan-instalacao-loja.png" alt="" loading="lazy" onerror="this.hidden=true"></div><div class="card-content"><h3>Primeira Mudança</h3><p>Chuveiros, torneiras, iluminação e tudo para usar a casa nova.</p><div class="card-cta">Ver produtos e instalações</div></div></a>
+    <a class="area-card" href="#seguranca"><div class="visual"><img src="assets/videos-solucoes/cameras-poster.jpg" alt="" loading="lazy" onerror="this.hidden=true"></div><div class="card-content"><h3>Segurança Eletrônica</h3><p>Câmeras, alarmes, portões e controle de acesso.</p><div class="card-cta">Ver soluções</div></div></a>
+    <a class="area-card" href="#automacao"><div class="visual"><img src="assets/videos-solucoes/casa-inteligente-poster.jpg" alt="" loading="lazy" onerror="this.hidden=true"></div><div class="card-content"><h3>Automação</h3><p>Controle sua casa com dispositivos inteligentes e rotinas.</p><div class="card-cta">Explorar automação</div></div></a>
+    <a class="area-card" href="#parceiros"><div class="visual"><img src="assets/apresentador-rovan-trena.png" alt="" loading="lazy" onerror="this.hidden=true"></div><div class="card-content"><h3>Parceiros</h3><p>Equipe técnica em campo para empresas, construtoras e condomínios.</p><div class="card-cta">Conhecer parceria</div></div></a>
+  </section>
 
-    <section class="section catalog" id="catalogo">
-      <div class="solutions-home">
-        <header class="solutions-intro">
-          <span class="eyebrow">SOLUÇÕES ROVAN</span>
-          <h2>Não escolha um produto no escuro.<br><em>Comece pela sua necessidade.</em></h2>
-          <p>Aqui você começa pela necessidade, não por uma prateleira. Descreva o local e o resultado desejado; a ROVAN transforma isso em orientação, materiais e instalação.</p>
-        </header>
-
-        <div class="solution-paths" aria-label="Escolha como deseja ser atendido">
-          <article class="solution-path featured"><span>01</span><div><small>SOLUÇÃO COMPLETA</small><h3>Quero receber tudo funcionando</h3><p>A ROVAN define os materiais, apresenta a proposta e executa a instalação.</p><button type="button" data-open-survey data-survey-type="Solução completa com material e instalação">Descrever minha necessidade →</button></div></article>
-          <article class="solution-path"><span>02</span><div><small>SÓ INSTALAÇÃO</small><h3>Já tenho ou vou comprar o produto</h3><p>Envie o modelo e as fotos do local para avaliarmos a compatibilidade e o serviço.</p><button type="button" data-open-survey data-survey-type="Instalação de produto já comprado">Solicitar instalação →</button></div></article>
-          <article class="solution-path"><span>03</span><div><small>PROJETO ESPECIAL</small><h3>Minha necessidade exige vistoria</h3><p>Para condomínios, empresas, indústrias e soluções integradas de maior porte.</p><button type="button" data-open-survey data-survey-type="Projeto especial / integrado">Iniciar diagnóstico →</button></div></article>
-        </div>
-
-        <div class="solutions-heading"><div><span class="eyebrow">O QUE VOCÊ PRECISA RESOLVER?</span><h2>Escolha uma área para começar</h2></div><p>Você responde somente às informações do seu caso. Nenhum produto é colocado no carrinho nesta etapa.</p></div>
-        <div class="solution-grid">
-          <article><span>⌁</span><h3>Elétrica e iluminação</h3><p>Tomadas, circuitos, luminárias, painéis, correções e melhorias.</p><button type="button" data-open-survey data-survey-type="Elétrica e iluminação">Quero orientação</button></article>
-          <article><span>≋</span><h3>Chuveiros e torneiras</h3><p>Instalação, substituição e verificação de compatibilidade do ponto existente.</p><button type="button" data-open-survey data-survey-type="Chuveiros e torneiras">Quero orientação</button></article>
-          <article><span>●</span><h3>Câmeras e CFTV</h3><p>Definição de pontos, cobertura, gravação, passagem de cabos e acesso remoto.</p><button type="button" data-open-survey data-survey-type="CFTV / câmeras">Quero orientação</button></article>
-          <article><span>◉</span><h3>Alarmes e cerca elétrica</h3><p>Proteção por ambientes, perímetro, sensores e formas de aviso.</p><button type="button" data-open-survey data-survey-type="Alarme / cerca elétrica">Quero orientação</button></article>
-          <article><span>↔</span><h3>Portões automáticos</h3><p>Automatização, substituição, adequação e avaliação do tipo de portão.</p><button type="button" data-open-survey data-survey-type="Motor de portão">Quero orientação</button></article>
-          <article><span>▣</span><h3>Acesso e fechaduras</h3><p>Fechaduras, reconhecimento facial, botoeiras e controle de entradas.</p><button type="button" data-open-survey data-survey-type="Controle de acesso / fechadura">Quero orientação</button></article>
-          <article><span>⌂</span><h3>Casa inteligente</h3><p>Iluminação, tomadas, rotinas e automações úteis para o dia a dia.</p><button type="button" data-open-survey data-survey-type="Casa inteligente">Quero orientação</button></article>
-          <article class="project-card"><span>+</span><h3>Projeto integrado</h3><p>Mais de uma solução, vários ambientes ou atendimento empresarial.</p><button type="button" data-open-survey data-survey-type="Projeto especial / integrado">Falar sobre o projeto</button></article>
-        </div>
-
-        <section class="campaign-videos" aria-labelledby="campaignVideosTitle">
-          <header><div><span class="eyebrow light">HISTÓRIAS ROVAN</span><h2 id="campaignVideosTitle">Veja cada solução<br>fazendo diferença.</h2></div><p>Situações do dia a dia mostram por que conforto, segurança e praticidade começam com uma boa orientação.</p></header>
-          <div class="campaign-video-grid">
-            <article><video controls playsinline preload="metadata" poster="assets/videos-solucoes/portao-automatico-poster.jpg" aria-label="Vídeo ROVAN sobre portão automático"><source src="assets/videos-solucoes/portao-automatico.mp4" type="video/mp4"></video><div><span>PORTÃO AUTOMÁTICO</span><h3>Chegar em casa sem precisar descer do carro</h3><button type="button" data-open-survey data-survey-type="Motor de portão">Quero uma solução para o portão</button></div></article>
-            <article><video controls playsinline preload="metadata" poster="assets/videos-solucoes/fechadura-eletronica-poster.jpg" aria-label="Vídeo ROVAN sobre fechadura eletrônica"><source src="assets/videos-solucoes/fechadura-eletronica.mp4" type="video/mp4"></video><div><span>FECHADURA ELETRÔNICA</span><h3>Entrar com mais rapidez e segurança</h3><button type="button" data-open-survey data-survey-type="Controle de acesso / fechadura">Quero uma fechadura eletrônica</button></div></article>
-            <article><video controls playsinline preload="metadata" poster="assets/videos-solucoes/cameras-poster.jpg" aria-label="Vídeo ROVAN sobre câmeras de segurança"><source src="assets/videos-solucoes/cameras.mp4" type="video/mp4"></video><div><span>CÂMERAS E CFTV</span><h3>Entender o que aconteceu antes de sair para verificar</h3><button type="button" data-open-survey data-survey-type="CFTV / câmeras">Quero avaliar os pontos de câmera</button></div></article>
-            <article><video controls playsinline preload="metadata" poster="assets/videos-solucoes/alarme-poster.jpg" aria-label="Vídeo ROVAN sobre sistema de alarme"><source src="assets/videos-solucoes/alarme.mp4" type="video/mp4"></video><div><span>ALARME</span><h3>Viajar com mais tranquilidade</h3><button type="button" data-open-survey data-survey-type="Alarme / cerca elétrica">Quero proteger o local</button></div></article>
-            <article><video controls playsinline preload="metadata" poster="assets/videos-solucoes/casa-inteligente-poster.jpg" aria-label="Vídeo ROVAN sobre casa inteligente"><source src="assets/videos-solucoes/casa-inteligente.mp4" type="video/mp4"></video><div><span>CASA INTELIGENTE</span><h3>Rotinas que trabalham por você</h3><button type="button" data-open-survey data-survey-type="Casa inteligente">Quero automatizar a casa</button></div></article>
-            <article><video controls playsinline preload="metadata" poster="assets/videos-solucoes/porteiro-gsm-poster.jpg" aria-label="Vídeo ROVAN sobre porteiro GSM"><source src="assets/videos-solucoes/porteiro-gsm.mp4" type="video/mp4"></video><div><span>PORTEIRO GSM</span><h3>Atender a entrada mesmo quando estiver longe</h3><button type="button" data-open-survey data-survey-type="Controle de acesso / fechadura">Quero conhecer esta solução</button></div></article>
-          </div>
-        </section>
-
-        <aside class="store-video solution-video">
-          <div><span class="eyebrow">VEJA A ROVAN EM AÇÃO</span><h3>Da necessidade<br>à casa funcionando.</h3><p>O vídeo mostra a proposta: entender o problema, definir a solução e entregar tudo instalado e testado.</p><small>O vídeo só começa quando você apertar o play.</small></div>
-          <video controls playsinline preload="metadata" poster="assets/rovan-como-funciona-poster.jpg?v=5" aria-label="Vídeo explicativo sobre as soluções ROVAN"><source src="assets/rovan-como-funciona.mp4?v=5" type="video/mp4">Seu navegador não consegue reproduzir este vídeo.</video>
-        </aside>
-      </div>
-
-      <div class="legacy-catalog" hidden>
-      <div class="category-page-intro">
-        <a href="index.html?atualizado=14#catalogo">← Voltar para todas as linhas</a>
-        <span class="eyebrow">CATÁLOGO ROVAN</span>
-        <h1 id="categoryPageTitle">Produtos</h1>
-        <p>Escolha o produto e, na etapa seguinte, decida se deseja a instalação da ROVAN.</p>
-      </div>
-      <div class="catalog-head">
-        <div>
-          <span class="eyebrow">ROVAN • PRODUTOS E INSTALAÇÃO</span>
-          <h2>Mais do que vender, entregamos funcionando</h2>
-          <p class="catalog-lead">Primeiro você escolhe o produto e vê o valor dele. Depois decide se quer que a ROVAN instale — a mão de obra aparece separadamente, antes de adicionar ao pedido.</p>
-        </div>
-        <label class="search" id="catalogSearch" hidden><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar nesta linha" aria-label="Buscar na linha selecionada"></label>
-      </div>
-      <div class="catalog-promise" aria-label="O que a ROVAN entrega">
-        <article><span>01</span><div><strong>Escolha orientada</strong><p>Produto compatível com a necessidade e com o local.</p></div></article>
-        <article><span>02</span><div><strong>Instalação profissional</strong><p>Serviço explicado, executado e testado pela ROVAN.</p></div></article>
-        <article><span>03</span><div><strong>Entrega com suporte</strong><p>Orientação de uso e atendimento para tirar dúvidas.</p></div></article>
-      </div>
-      <aside class="store-video">
-        <div><span class="eyebrow">ENTENDA EM 35 SEGUNDOS</span><h3>Você escolhe.<br>Nós instalamos.</h3><p>Veja como funciona desde a escolha do produto até a entrega com tudo instalado, configurado e testado.</p><small>O vídeo só começa quando você apertar o play.</small></div>
-        <video controls playsinline preload="metadata" poster="assets/rovan-como-funciona-poster.jpg?v=5" aria-label="Vídeo explicativo sobre a loja ROVAN"><source src="assets/rovan-como-funciona.mp4?v=5" type="video/mp4">Seu navegador não consegue reproduzir este vídeo.</video>
-      </aside>
-      <p class="catalog-instruction" id="catalogInstruction">Selecione uma linha para conhecer somente os produtos e serviços relacionados.</p>
-      <div class="filters catalog-lines" id="filters" aria-label="Escolher uma linha de produtos e serviços">
-        <button type="button" data-filter="essenciais"><span>⌁</span><strong>Elétrica e utilidades</strong><small>Tomadas, extensões e itens essenciais</small></button>
-        <button type="button" data-filter="iluminacao"><span>☼</span><strong>Iluminação</strong><small>Lâmpadas, painéis e luminárias</small></button>
-        <button type="button" data-filter="banheiro"><span>≋</span><strong>Banheiro e hidráulica</strong><small>Chuveiros, torneiras e acessórios</small></button>
-        <button type="button" data-filter="alarmes"><span>◉</span><strong>Alarmes</strong><small>Kits, centrais e sensores</small></button>
-        <button type="button" data-filter="cftv"><span>●</span><strong>CFTV e câmeras Wi-Fi</strong><small>Kits e câmeras para cada ambiente</small></button>
-        <button type="button" data-filter="portoes"><span>↔</span><strong>Portões automáticos</strong><small>Motores e soluções de acesso</small></button>
-        <button type="button" data-filter="fechaduras"><span>▣</span><strong>Controle de acesso e fechaduras</strong><small>Escolha a marca e depois o modelo compatível</small></button>
-        <button type="button" data-filter="automacao"><span>⌂</span><strong>Casa inteligente</strong><small>Interruptores, tomadas e automações úteis</small></button>
-      </div>
-      <div class="catalog-results" id="catalogResults" hidden>
-        <div class="catalog-selection"><div><span>Linha selecionada</span><strong id="selectedCategoryName"></strong></div><button type="button" id="closeCatalogLine">← Trocar de linha</button></div>
-        <div class="brand-filter" id="brandFilter" hidden aria-label="Filtrar produtos por marca">
-          <div><strong>Escolha a marca</strong><small>Se ainda não sabe, mantenha “Todas”.</small></div>
-          <div class="brand-options" id="brandOptions"></div>
-        </div>
-        <aside class="category-tip" id="categoryTip" aria-live="polite">
-        <img src="assets/apresentador-rovan-loja.png" alt="">
-          <div><span>DICA DA ROVAN</span><strong id="categoryTipTitle"></strong><p id="categoryTipText"></p></div>
-          <button type="button" data-open-planner>Tire sua dúvida →</button>
-        </aside>
-        <p class="catalog-count" id="catalogCount"></p>
-        <p class="catalog-price-note"><strong>O preço exibido no cartão é somente do produto.</strong> Ao escolher um item, você decide se quer a instalação e vê a projeção da mão de obra separadamente.</p>
-        <div class="product-grid" id="productGrid"></div>
-        <p class="empty-state" id="emptyState" hidden>Nenhum item encontrado. Tente outra busca.</p>
-      </div>
-      </div>
-    </section>
-
-    <section class="affiliate-home-entry" aria-label="Compre direto no Mercado Livre">
-      <div>
-        <span class="eyebrow">NOVO • COMPRE DIRETO</span>
-        <h2>25 itens selecionados para comprar direto</h2>
-        <p>Prefere escolher e pagar diretamente ao vendedor? Consulte a seleção enxuta da ROVAN e depois solicite somente a instalação, se precisar.</p>
-      </div>
-      <a class="button primary" href="afiliados.html">Abrir catálogo de compra direta →</a>
-    </section>
-
-    <section class="planner-banner">
-      <img class="planner-presenter" src="assets/apresentador-rovan-apresenta-loja.png" alt="Apresentador da ROVAN mostrando as opções">
-      <div>
-        <span class="eyebrow light">NÃO SABE POR ONDE COMEÇAR?</span>
-        <h2>Conte seu momento.<br>Nós montamos o caminho.</h2>
-      </div>
-      <p>Responda algumas perguntas rápidas e prepare um diagnóstico inicial para conversar com a ROVAN.</p>
-      <button class="button accent" type="button" data-open-planner>Escolher minha necessidade →</button>
-    </section>
-
-    <section class="section service-prices" id="instalacao">
-      <div class="service-heading-wrap">
-        <div class="section-heading">
-          <span class="eyebrow">INSTALAÇÃO PROFISSIONAL</span>
-          <h2>A instalação começa com o diagnóstico certo</h2>
-          <p>Fotos, medidas e informações do local ajudam a definir materiais, dificuldade, prazo e mão de obra antes da execução.</p>
-        </div>
-        <img class="service-presenter" src="assets/apresentador-rovan-instalacao-loja.png" alt="Técnico ROVAN apresentando uma instalação elétrica">
-      </div>
-      <div class="installation-explainer"><strong>Como consultar:</strong><span>Escolha uma solução, descreva o local e envie fotos. A ROVAN confirma o escopo e apresenta a proposta antes de qualquer compra ou serviço.</span><button type="button" data-open-survey data-survey-type="Instalação de produto já comprado">Solicitar avaliação →</button></div>
-    </section>
-
-    <section class="section payment-section" id="pagamento">
-      <div class="section-heading">
-        <span class="eyebrow">VOCÊ ESCOLHE O MELHOR CAMINHO</span>
-        <h2>Escolha o caminho que faz sentido para você</h2>
-        <p>Sem compra no escuro: primeiro confirmamos a necessidade; depois combinamos materiais, instalação e pagamento.</p>
-      </div>
-      <div class="payment-flow">
-        <article><span class="payment-icon">01</span><div><span class="payment-kicker">SOLUÇÃO COMPLETA</span><h3>A ROVAN fornece e instala</h3><p>Após o diagnóstico, você recebe uma proposta com materiais, serviço, condições e responsabilidades bem definidos.</p></div></article>
-        <article><span class="payment-icon">02</span><div><span class="payment-kicker">COMPRA DIRETA</span><h3>Você compra; a ROVAN instala</h3><p>Use a seleção “Compre direto”, compre do vendedor e solicite a instalação separadamente.</p></div></article>
-        <article><span class="payment-icon">03</span><div><span class="payment-kicker">PROJETO ESPECIAL</span><h3>Vistoria e proposta por etapas</h3><p>Para necessidades maiores, organizamos materiais, infraestrutura, execução e valores por solução.</p></div></article>
-      </div>
-      <div class="payment-assurance"><span>✓ Confirmação antes do pagamento</span><span>✓ Materiais e mão de obra separados</span><span>✓ Pix ou cartão conforme a proposta</span></div>
-      <details class="payment-details">
-        <summary>Ver detalhes de pagamento, visita e garantia</summary>
-        <div><p><strong>Pagamento:</strong> equipamentos sob encomenda são pagos após a confirmação. Nas soluções maiores, os materiais são antecipados e a mão de obra segue as etapas do orçamento.</p><p><strong>Visita técnica:</strong> quando necessária, o valor é informado antes do agendamento e pode virar crédito na contratação, conforme a proposta.</p><p><strong>Tudo documentado:</strong> disponibilidade, prazos, garantia, alterações e cancelamento ficam registrados antes da compra.</p><p><strong>Segurança eletrônica:</strong> a ROVAN vende, instala, configura e orienta. O acesso final fica com o cliente; não oferecemos monitoramento remoto.</p></div>
-      </details>
-    </section>
-
-    <section class="section how" id="como-funciona">
-      <div class="section-heading">
-        <span class="eyebrow">DO CLIQUE À INSTALAÇÃO</span>
-        <h2>Da necessidade à solução pronta</h2>
-      </div>
-      <ol class="steps">
-        <li><b>1</b><div><h3>Você explica</h3><p>Escolha a área, descreva a necessidade e envie fotos do local.</p></div></li>
-        <li><b>2</b><div><h3>A ROVAN define</h3><p>Validamos compatibilidade, materiais, infraestrutura e mão de obra.</p></div></li>
-        <li><b>3</b><div><h3>Entregamos funcionando</h3><p>Executamos o combinado, testamos e orientamos o uso.</p></div></li>
-      </ol>
-      <div class="survey-callout"><img class="survey-presenter" src="assets/apresentador-rovan-trena.png" alt="Técnico ROVAN fazendo a medição do local"><div><span class="eyebrow">SOLUÇÃO PERSONALIZADA</span><h3>Antecipe a vistoria com fotos do local</h3><p>As respostas ajudam a estimar a mão de obra, prever os materiais e descobrir se tudo pode ser orientado à distância ou se vale agendar uma visita.</p></div><button class="button primary" type="button" data-open-survey>Iniciar pré-vistoria</button></div>
-    </section>
-
-    <section class="cta">
-      <span class="eyebrow light">ROVAN</span>
-      <h2>Você muda.<br>Nós deixamos tudo pronto.</h2>
-      <button class="button white" type="button" data-open-planner>Montar minha solução</button>
-    </section>
-
-    <aside class="enterprise-entry" aria-label="Soluções corporativas da ROVAN">
-      <div>
-        <span class="eyebrow">ROVAN PARA EMPRESAS E DISTRIBUIDORAS</span>
-        <h2>Projetos maiores também precisam de uma equipe em campo.</h2>
-        <p>A ROVAN atua como parceira técnica em implantações, instalações programadas e demandas de maior porte.</p>
-      </div>
-      <a class="button enterprise-button" href="parceria.html">Conhecer a atuação corporativa →</a>
-    </aside>
-  </main>
-
-  <footer>
-    <div class="brand footer-brand"><img class="brand-logo" src="assets/logo-rovan.png" alt=""><span><strong>ROVAN</strong><small>Casa pronta. Vida tranquila.</small></span></div>
-    <p>Atendimento em São Leopoldo, Portão, Novo Hamburgo, Estância Velha, Ivoti e Capela de Santana.</p>
-    <a class="footer-enterprise-link" href="parceria.html">Empresas e distribuidoras</a>
-    <button type="button" id="openAdmin" hidden>Gestão do catálogo</button>
-  </footer>
-
-  <aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="Carrinho">
-    <div class="drawer-head"><div><span class="eyebrow">SEU PEDIDO</span><h2>Carrinho</h2></div><button type="button" data-close aria-label="Fechar">×</button></div>
-    <div class="cart-items" id="cartItems"></div>
-    <div class="cart-empty" id="cartEmpty"><span>⌂</span><p>Seu carrinho está vazio.</p><small>Escolha produtos ou monte uma solução.</small></div>
-    <div class="cart-summary" id="cartSummary">
-      <div class="install-toggle"><span>✓ A instalação é escolhida separadamente em cada produto.</span></div>
-      <div class="customer-fields">
-        <label><span>Seu nome</span><input id="customerName" type="text" autocomplete="name" placeholder="Como podemos chamar você?" required></label>
-        <label><span>Telefone / WhatsApp</span><input id="customerPhone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(51) 99999-9999" required></label>
-        <label class="wide"><span>Endereço completo da entrega ou instalação</span><input id="serviceAddress" type="text" autocomplete="street-address" placeholder="Rua, número, bairro e cidade" required></label>
-        <label class="wide"><span>Complemento ou ponto de referência <small>(opcional)</small></span><input id="serviceReference" type="text" placeholder="Apartamento, bloco ou referência próxima"></label>
-        <label><span>Melhor dia <small>(preferência)</small></span><input id="preferredDate" type="date"></label>
-        <label><span>Melhor período</span><select id="preferredPeriod"><option>Manhã</option><option>Tarde</option><option>Horário comercial</option><option>Sábado</option><option>A combinar</option></select></label>
-      </div>
-      <small class="schedule-note">A data é uma preferência. A ROVAN confirma o agendamento pelo WhatsApp.</small>
-      <label class="payment-choice"><span>Como prefere pagar após a confirmação?</span><select id="paymentPreference"><option value="Quero receber as opções no orçamento">Quero receber as opções no orçamento</option><option value="Pix após confirmação">Pix após confirmação</option><option value="Link de cartão após confirmação">Link de cartão após confirmação</option><option value="Pagamento presencial na entrega/instalação">Pagamento presencial na entrega/instalação</option><option value="Solução personalizada: materiais antecipados e mão de obra por etapas">Solução personalizada: materiais antecipados e mão de obra por etapas</option></select></label>
-      <div><span>Subtotal dos produtos</span><strong id="cartTotal">R$ 0,00</strong></div>
-      <small>Este é um pedido de confirmação, não uma cobrança. A ROVAN verifica disponibilidade e envia as condições antes de receber qualquer valor.</small>
-      <button class="button primary full" type="button" id="checkoutButton">Solicitar pelo WhatsApp</button>
-    </div>
-  </aside>
-
-  <div class="modal" id="plannerModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="plannerTitle">
-    <div class="modal-card">
-      <button class="modal-close" type="button" data-close aria-label="Fechar">×</button>
-      <span class="eyebrow">ROVAN GUIA</span><h2 id="plannerTitle">O que você precisa resolver?</h2>
-      <p>Escolha a área principal. Depois você descreve o local e pode anexar fotos.</p>
-      <div class="choice-grid">
-        <label><input type="radio" name="plannerChoice" value="Elétrica e iluminação"><span><b>☼</b><strong>Elétrica e iluminação</strong><small>Tomadas, circuitos e luminárias</small></span></label>
-        <label><input type="radio" name="plannerChoice" value="Chuveiros e torneiras"><span><b>≋</b><strong>Chuveiros e torneiras</strong><small>Instalação e compatibilidade</small></span></label>
-        <label><input type="radio" name="plannerChoice" value="Alarme / cerca elétrica"><span><b>◉</b><strong>Alarme e cerca</strong><small>Proteção interna e perimetral</small></span></label>
-        <label><input type="radio" name="plannerChoice" value="CFTV / câmeras"><span><b>●</b><strong>Câmeras e CFTV</strong><small>Pontos, cobertura e gravação</small></span></label>
-        <label><input type="radio" name="plannerChoice" value="Motor de portão"><span><b>↔</b><strong>Portão automático</strong><small>Deslizante, basculante ou pivotante</small></span></label>
-        <label><input type="radio" name="plannerChoice" value="Controle de acesso / fechadura"><span><b>▣</b><strong>Acesso e fechaduras</strong><small>Entradas, portas e identificação</small></span></label>
-        <label><input type="radio" name="plannerChoice" value="Casa inteligente"><span><b>⌂</b><strong>Casa inteligente</strong><small>Automação e rotinas úteis</small></span></label>
-        <label><input type="radio" name="plannerChoice" value="Projeto especial / integrado"><span><b>+</b><strong>Projeto integrado</strong><small>Mais de uma solução ou área</small></span></label>
-      </div>
-      <button class="button primary full" type="button" id="plannerResult">Continuar para o diagnóstico</button>
-    </div>
-  </div>
-
-  <div class="modal" id="adminModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
-    <div class="modal-card admin-card">
-      <button class="modal-close" type="button" data-close aria-label="Fechar">×</button>
-      <span class="eyebrow">CATÁLOGO ROVAN</span><h2 id="adminTitle">Gestão dos produtos</h2>
-      <p>Cadastre, edite e organize produtos. Esta versão fica salva neste navegador; use a exportação como backup até conectarmos a área administrativa online.</p>
-      <div class="admin-summary"><strong id="adminCount"></strong><span>Venda sob consulta, sem exibir estoque.</span></div>
-      <h3 id="formTitle">Adicionar produto</h3>
-      <form id="productForm" class="admin-form">
-        <input type="hidden" id="editingId">
-        <input name="name" required placeholder="Nome do produto">
-        <input name="price" inputmode="decimal" placeholder="Preço: 59,90 (vazio = sob consulta)">
-        <select name="category" required><option value="essenciais">Primeiros essenciais</option><option value="iluminacao">Iluminação e elétrica</option><option value="banheiro">Banheiro e hidráulica</option><option value="alarmes">Alarmes</option><option value="cftv">CFTV</option><option value="portoes">Portões automáticos</option><option value="fechaduras">Controle de acesso e fechaduras</option><option value="automacao">Casa inteligente</option><option value="seguranca">Casa segura</option><option value="kits">Kits</option></select>
-        <input name="image" inputmode="url" placeholder="Link da imagem">
-        <label class="file-field">Ou escolher imagem<input name="imageFile" type="file" accept="image/*"></label>
-        <textarea name="description" placeholder="Descrição curta (pode preencher depois)"></textarea>
-        <div class="form-buttons"><button class="button primary" id="saveProduct" type="submit">Adicionar produto</button><button type="button" id="cancelEdit" hidden>Cancelar</button><button type="button" class="danger" id="deleteProduct" hidden>Excluir</button></div>
-      </form>
-      <div class="admin-actions">
-        <button type="button" id="exportCatalog">Exportar catálogo</button>
-        <label class="import-label">Importar catálogo<input type="file" id="importCatalog" accept="application/json"></label>
-        <button type="button" id="resetCatalog">Restaurar catálogo da Kyte</button>
-      </div>
-      <div class="admin-list" id="adminList"></div>
-    </div>
-  </div>
-
-  <div class="modal" id="customizeModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="customizeTitle">
-    <div class="modal-card customize-card">
-      <button class="modal-close" type="button" data-close aria-label="Fechar">×</button>
-      <span class="eyebrow">MONTE COM A ROVAN</span>
-      <h2 id="customizeTitle">Personalizar kit</h2>
-      <p id="customizeIntro">Escolha uma configuração inicial. Antes da compra, a ROVAN confirma equipamentos, compatibilidade e instalação.</p>
-      <form id="customizeForm" class="customize-form">
-        <input type="hidden" name="productId">
-        <div id="alarmCustomizeFields">
-          <label id="sensorConnectionField"><span>Tipo de sensores</span><select name="sensorConnection"><option value="Com fio">Com fio - menor custo</option><option value="Sem fio">Sem fio - instalação mais limpa</option><option value="Configuração mista" selected>Configuração mista</option></select></label>
-          <label><span>Sensores de porta/janela</span><input type="number" name="openingSensors" min="1" max="32" value="2"></label>
-          <label><span>Sensores internos PET</span><input type="number" name="internalSensors" min="0" max="16" value="1"></label>
-          <label><span>Sensores externos</span><input type="number" name="externalSensors" min="0" max="16" value="0"></label>
-          <label><span>Controles adicionais</span><input type="number" name="extraRemotes" min="1" max="16" value="1"></label>
-          <div class="included-note" id="alarmIncludedNote">O conteúdo do kit será confirmado conforme a central escolhida.</div>
-        </div>
-        <div id="cftvCustomizeFields" hidden>
-          <fieldset><legend>Tecnologia das câmeras</legend>
-            <label><input type="radio" name="cftvTechnology" value="Analógico 1 MP" checked><span>Analógico 1 MP <small>opção econômica</small></span></label>
-            <label><input type="radio" name="cftvTechnology" value="Analógico 2 MP Full Color"><span>Analógico 2 MP Full Color <small>mais definição e cores à noite</small></span></label>
-            <label><input type="radio" name="cftvTechnology" value="IP"><span>IP <small>rede, expansão e recursos avançados</small></span></label>
-          </fieldset>
-          <label><span>Câmeras dome — áreas internas/protegidas</span><input type="number" name="domeCameras" min="0" max="8" value="2"></label>
-          <label><span>Câmeras bullet — áreas externas/perímetro</span><input type="number" name="bulletCameras" min="0" max="8" value="2"></label>
-          <div class="included-note"><strong>Incluso:</strong> HD de 500 GB. O tempo estimado de gravação será confirmado conforme a tecnologia e a configuração escolhidas.</div>
-        </div>
-        <button class="button primary full" type="submit">Adicionar configuração ao pedido</button>
-      </form>
-    </div>
-  </div>
-
-  <div class="modal" id="firstMoveModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="firstMoveTitle">
-    <div class="modal-card first-move-card">
-      <button class="modal-close" type="button" data-close aria-label="Fechar">×</button>
-      <span class="eyebrow">SUA PRIMEIRA MUDANÇA</span>
-      <h2 id="firstMoveTitle">Monte a lista da casa por ambiente</h2>
-      <p>Marque somente o que precisa e ajuste as quantidades. Antes da compra, a ROVAN confirma modelos, tensão, medidas e compatibilidade.</p>
-      <div class="first-move-progress"><strong id="firstMoveCount">0 itens selecionados</strong><span>A lista fica salva neste aparelho.</span></div>
-      <form id="firstMoveForm">
-        <div class="first-move-rooms" id="firstMoveRooms"></div>
-        <label class="first-move-install"><input type="checkbox" id="firstMoveInstallation" checked><span><strong>Quero que a ROVAN instale os itens selecionados</strong><small>A mão de obra será calculada conforme a lista, as fotos e as condições do imóvel.</small></span></label>
-        <div class="first-move-actions"><button class="button secondary" type="button" id="firstMoveClear">Limpar lista</button><button class="button primary" type="submit">Adicionar lista ao pedido</button></div>
-      </form>
-    </div>
-  </div>
-
-  <div class="modal" id="installationModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="installationProductName">
-    <div class="modal-card installation-card">
-      <button class="modal-close" type="button" data-close aria-label="Fechar">×</button>
-      <span class="eyebrow">ESCOLHA DO PEDIDO</span>
-      <div class="installation-product-head">
-        <div class="installation-product-image" id="installationProductImage"></div>
-        <div><h2 id="installationProductName">Produto</h2><p>O valor abaixo é somente do produto. A instalação é opcional e aparece separadamente.</p><div class="choice-product-price"><span>VALOR DO PRODUTO</span><strong id="installationProductPrice">Sob consulta</strong></div></div>
-      </div>
-      <div class="installation-question" id="installationQuestion">
-        <strong>Você quer que a ROVAN instale este produto?</strong>
-        <p>Escolha uma opção para continuar.</p>
-        <div><button class="button secondary" type="button" id="productOnlyAdd">Não, quero somente o produto</button><button class="button primary" type="button" id="showInstallation">Sim, quero que a ROVAN instale</button></div>
-      </div>
-      <div class="installation-reveal" id="installationReveal" hidden>
-        <div class="installation-estimate"><span id="installationEstimateLabel">Mão de obra estimada</span><strong id="installationEstimateValue">Sob análise</strong><small id="installationEstimateUnit"></small></div>
-        <div class="installed-total"><small>PRODUTO INSTALADO</small><strong id="installationGrandTotal">Sob consulta</strong><span>Equipamento e instalação em condição básica.</span></div>
-        <div class="installation-details-grid">
-          <section><h3>O que está incluído</h3><ul id="installationIncluded"></ul></section>
-          <section><h3>O que pode alterar o valor</h3><p id="installationConditions"></p></section>
-        </div>
-        <div class="installation-reference"><strong>Condições e referências pertinentes</strong><p id="installationReference"></p><small>A projeção não é cobrança. O valor final e o escopo são confirmados antes do serviço.</small></div>
-        <div class="installation-actions"><button class="button primary" type="button" id="installationAdd">Adicionar produto + solicitar instalação</button><button class="button secondary" type="button" id="installationSurvey">Enviar informações do local</button></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="modal" id="surveyModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="surveyTitle">
-    <div class="modal-card survey-card">
-      <button class="modal-close" type="button" data-close aria-label="Fechar">×</button>
-      <span class="eyebrow">PRÉ-VISTORIA ROVAN</span><h2 id="surveyTitle">Conte como é o local</h2>
-      <p>As respostas ajudam no primeiro diagnóstico, na estimativa inicial de mão de obra e na lista de materiais. Não substituem o orçamento final nem a visita quando ela for necessária.</p>
-      <form id="surveyForm" class="survey-form">
-        <label><span>Cidade</span><input name="city" required placeholder="Ex.: São Leopoldo"></label>
-        <label><span>Bairro</span><input name="neighborhood" required placeholder="Ex.: Centro"></label>
-        <label><span>Tipo de solução</span><select name="projectType" required><option value="">Selecione</option><option>Solução completa com material e instalação</option><option>Instalação de produto já comprado</option><option>Elétrica e iluminação</option><option>Chuveiros e torneiras</option><option>Alarme / cerca elétrica</option><option>CFTV / câmeras</option><option>Motor de portão</option><option>Controle de acesso / fechadura</option><option>Casa inteligente</option><option>Projeto especial / integrado</option><option>Outro</option></select></label>
-        <label><span>Tipo de imóvel</span><select name="propertyType" required><option value="">Selecione</option><option>Casa</option><option>Apartamento</option><option>Loja / comércio</option><option>Indústria</option><option>Condomínio</option></select></label>
-        <label><span>Acesso ao forro ou telhado</span><select name="ceilingAccess"><option>Não sei informar</option><option>Tem acesso fácil ao forro</option><option>Será necessário subir no forro</option><option>Pode ser necessário retirar telhas</option><option>Não existe acesso ao forro</option></select></label>
-        <label><span>Passagem para a fiação</span><select name="wiringRoute"><option>Não sei informar</option><option>Existe tubulação livre</option><option>Existe tubulação, mas precisa verificar</option><option>Será necessária tubulação aparente</option><option>Pode ser necessário cavar</option></select></label>
-        <label><span>Piso no trajeto</span><select name="floorWork"><option>Não se aplica</option><option>Terra / jardim</option><option>Contrapiso</option><option>Piso ou PVS a retirar e reinstalar</option><option>Não sei informar</option></select></label>
-        <label><span>Energia elétrica próxima</span><select name="power"><option>Não sei informar</option><option>Há tomada próxima</option><option>Há ponto elétrico próximo</option><option>Será necessário puxar fiação</option><option>No portão, a elétrica já está pronta</option><option>No portão, será necessário levar energia</option></select></label>
-        <label class="wide"><span>Onde fica o roteador e como é o sinal no local?</span><textarea name="router" placeholder="Ex.: roteador na sala; sinal fraco no portão e no fundo do pátio"></textarea></label>
-        <label class="wide"><span>Observações sobre o percurso, altura ou obstáculos</span><textarea name="notes" placeholder="Ex.: precisa passar pelo forro, retirar duas telhas, instalar tubulação externa..."></textarea></label>
-        <div class="photo-checklist wide">
-          <h3>Fotos recomendadas</h3><p>Escolha imagens nítidas e abertas, além de detalhes quando necessário.</p>
-          <label>Visão geral do local<input type="file" name="photosOverview" accept="image/*" multiple></label>
-          <label>Acesso ao forro ou telhado<input type="file" name="photosCeiling" accept="image/*" multiple></label>
-          <label>Roteador e sinal no local<input type="file" name="photosRouter" accept="image/*" multiple></label>
-          <label>Tomada ou ponto elétrico mais próximo<input type="file" name="photosPower" accept="image/*" multiple></label>
-          <label>Trajeto possível da fiação/tubulação<input type="file" name="photosRoute" accept="image/*" multiple></label>
-          <label>Solo, piso ou PVS que podem ser removidos<input type="file" name="photosGround" accept="image/*" multiple></label>
-        </div>
-        <div class="privacy-note wide">Nesta versão, as fotos ficam somente no seu aparelho. O resumo será preparado para o WhatsApp e você anexará as imagens na conversa.</div>
-        <button class="button primary full wide" type="submit">Preparar resumo para revisar</button>
-        <div class="survey-result wide" id="surveyResult" hidden><h3>Revise antes de enviar</h3><textarea id="surveySummary" readonly></textarea><button type="button" id="copySurvey">Abrir WhatsApp</button><small>A conversa será aberta com o resumo preenchido. Depois, anexe as fotos do local.</small></div>
-      </form>
-    </div>
-  </div>
-
-  <div class="overlay" id="overlay"></div>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="catalog-data.js?v=13"></script>
-  <script src="app-v3.js?v=18-solucoes"></script>
+  <section class="fan-campaign" aria-labelledby="fan-title">
+    <div class="campaign-copy"><span class="eyebrow">CONFORTO EM CASA</span><h2 id="fan-title">O calor atrapalhou o filme?</h2><p>Você escolhe o ventilador. A ROVAN instala para você aproveitar o conforto.</p><p>Já comprou? Envie o modelo e uma foto do local para consultar a instalação.</p><a class="action" href="https://wa.me/5551995607385?text=Ol%C3%A1%2C%20ROVAN%21%20Quero%20consultar%20a%20instala%C3%A7%C3%A3o%20de%20um%20ventilador%20de%20teto.%20Vou%20enviar%20o%20modelo%20e%20fotos%20do%20local." target="_blank" rel="noopener">Instalar meu ventilador</a></div>
+    <video controls playsinline preload="none" poster="assets/ventilador-rovan-poster.jpg" aria-label="Vídeo de instalação de ventilador pela ROVAN"><source src="assets/ventilador-rovan.mp4" type="video/mp4"><track kind="captions" src="assets/ventilador-rovan.vtt" srclang="pt-BR" label="Português">Seu navegador não consegue reproduzir este vídeo.</video>
+  </section>
+  <aside class="bottom-action"><div><h3>Já comprou o produto?</h3><p>Solicite somente a instalação. A ROVAN confirma o serviço e a compatibilidade.</p></div><a class="action" href="https://wa.me/5551995607385?text=Ol%C3%A1%2C%20ROVAN%21%20Gostaria%20de%20solicitar%20uma%20instala%C3%A7%C3%A3o.%20Podemos%20conversar%20sobre%20o%20produto%20e%20o%20local%3F" target="_blank" rel="noopener">Solicitar instalação</a></aside>
+</div>
+<div data-page="primeira-mudanca" class="area-page" hidden>
+<a class="crumb" href="#inicio">Todas as áreas</a>
+<section class="area-intro"><div><h1>Primeira Mudança</h1><p>Escolha o que falta para sua casa funcionar. Você pode solicitar o produto com instalação ou contratar somente a mão de obra.</p></div><div class="visual"><img src="assets/rovan-como-funciona-poster.jpg?v=5" alt="Casa pronta e instalação ROVAN" onerror="this.hidden=true"></div></section>
+<div class="section-head"><div><h2>Escolha os produtos</h2><p>Escolha uma categoria para conhecer os produtos e consultar a instalação.</p></div></div>
+<section class="category-grid">
+<a class="category" href="categoria.html?linha=banheiro" target="_blank" rel="noopener"><h3>Chuveiros, torneiras e hidráulica</h3><p>Chuveiros elétricos, torneiras, sifões, engates e acessórios.</p><strong>Ver produtos</strong></a>
+<a class="category" href="categoria.html?linha=iluminacao" target="_blank" rel="noopener"><h3>Iluminação</h3><p>Lâmpadas, plafons, painéis, spots e fitas LED.</p><strong>Ver produtos</strong></a>
+<a class="category" href="categoria.html?linha=essenciais" target="_blank" rel="noopener"><h3>Elétrica e utilidades</h3><p>Tomadas, interruptores, conectores e itens essenciais.</p><strong>Ver produtos</strong></a>
+<a class="category" href="categoria.html?linha=infraestrutura" target="_blank" rel="noopener"><h3>TV e infraestrutura</h3><p>Suportes de TV, pontos de rede e acabamentos.</p><strong>Ver produtos</strong></a>
+<a class="category" href="#automacao"><h3>Casa inteligente</h3><p>Automação de iluminação, tomadas e rotinas.</p><strong>Ver automação</strong></a>
+<a class="category" href="afiliados.html" target="_blank" rel="noopener"><h3>Compra direta</h3><p>Seleção atual de produtos para comprar no vendedor e contratar a instalação depois.</p><strong>Ver compra direta</strong></a>
+</section>
+<div class="section-head"><h2>Como prefere instalar?</h2></div>
+<div class="method-grid"><article class="method"><h3>Instalação avulsa</h3><p>Escolha um item ou serviço. O valor será confirmado conforme o ponto existente e as condições do local.</p><a href="https://wa.me/5551995607385?text=Ol%C3%A1%2C%20ROVAN%21%20Gostaria%20de%20solicitar%20uma%20instala%C3%A7%C3%A3o.%20Podemos%20conversar%20sobre%20o%20produto%20e%20o%20local%3F" target="_blank" rel="noopener">Ver atendimento</a></article><article class="method"><h3>Conjunto de instalações</h3><p>Monte uma lista da casa e solicite uma proposta para executar vários itens na mesma visita.</p><a href="https://wa.me/5551995607385?text=Ol%C3%A1%2C%20ROVAN%21%20Gostaria%20de%20solicitar%20uma%20instala%C3%A7%C3%A3o.%20Podemos%20conversar%20sobre%20o%20produto%20e%20o%20local%3F" target="_blank" rel="noopener">Montar lista</a></article></div>
+</div>
+<div data-page="seguranca" class="area-page" hidden>
+<a class="crumb" href="#inicio">Todas as áreas</a><section class="area-intro"><div><h1>Segurança Eletrônica</h1><p>Escolha os equipamentos e a instalação conforme o seu imóvel. Para projetos maiores, solicite uma avaliação técnica.</p></div><div class="visual"><img src="assets/videos-solucoes/cameras-poster.jpg" alt="Solução de câmeras ROVAN" onerror="this.hidden=true"></div></section>
+<div class="section-head"><div><h2>Escolha a solução</h2><p>Escolha uma categoria para conhecer os produtos e consultar a instalação.</p></div></div><section class="category-grid">
+<a class="category" href="categoria.html?linha=cftv" target="_blank" rel="noopener"><h3>Câmeras e CFTV</h3><p>Câmeras IP, sistemas de gravação e kits.</p><strong>Ver equipamentos</strong></a>
+<a class="category" href="categoria.html?linha=alarmes" target="_blank" rel="noopener"><h3>Alarmes e sensores</h3><p>Centrais, sensores, sirenes e kits de proteção.</p><strong>Ver equipamentos</strong></a>
+<a class="category" href="categoria.html?linha=portoes" target="_blank" rel="noopener"><h3>Portões automáticos</h3><p>Motores deslizantes e basculantes, acessórios e manutenção.</p><strong>Ver equipamentos</strong></a>
+<a class="category" href="categoria.html?linha=fechaduras" target="_blank" rel="noopener"><h3>Controle de acesso e fechaduras</h3><p>Fechaduras, porteiros, interfonia e controladores.</p><strong>Ver equipamentos</strong></a>
+<a class="category" href="https://wa.me/5551995607385?text=Ol%C3%A1%2C%20ROVAN%21%20Gostaria%20de%20solicitar%20uma%20instala%C3%A7%C3%A3o.%20Podemos%20conversar%20sobre%20o%20produto%20e%20o%20local%3F" target="_blank" rel="noopener"><h3>Projeto ou manutenção</h3><p>Avaliação, revisão e modernização de sistemas existentes.</p><strong>Solicitar avaliação</strong></a></section>
+<aside class="bottom-action"><div><h3>Precisando de uma vistoria?</h3><p>Descreva a necessidade e encaminhe as informações do local pelo WhatsApp da ROVAN.</p></div><a class="action" href="https://wa.me/5551995607385?text=Ol%C3%A1%2C%20ROVAN%21%20Gostaria%20de%20solicitar%20uma%20instala%C3%A7%C3%A3o.%20Podemos%20conversar%20sobre%20o%20produto%20e%20o%20local%3F" target="_blank" rel="noopener">Solicitar avaliação</a></aside>
+</div>
+<div data-page="automacao" class="area-page" hidden>
+<a class="crumb" href="#inicio">Todas as áreas</a><section class="area-intro"><div><h1>Automação</h1><p>Escolha dispositivos inteligentes ou monte um projeto de automação para o seu dia a dia.</p></div><div class="visual"><img src="assets/videos-solucoes/casa-inteligente-poster.jpg" alt="Automação e casa inteligente" onerror="this.hidden=true"></div></section>
+<div class="section-head"><div><h2>O que gostaria de automatizar?</h2><p>Consulte o catálogo já existente e confirme modelos e preços com a ROVAN.</p></div></div><section class="category-grid">
+<a class="category" href="categoria.html?linha=automacao" target="_blank" rel="noopener"><h3>Tomadas e interruptores inteligentes</h3><p>Controle as luzes e os equipamentos conectados.</p><strong>Ver catálogo</strong></a>
+<a class="category" href="categoria.html?linha=automacao" target="_blank" rel="noopener"><h3>Rotinas e controle por aplicativo</h3><p>Comandos, temporização e soluções compatíveis com seu ambiente.</p><strong>Ver catálogo</strong></a>
+<a class="category" href="https://wa.me/5551995607385?text=Ol%C3%A1%2C%20ROVAN%21%20Gostaria%20de%20solicitar%20uma%20instala%C3%A7%C3%A3o.%20Podemos%20conversar%20sobre%20o%20produto%20e%20o%20local%3F" target="_blank" rel="noopener"><h3>Projeto de casa inteligente</h3><p>Integração de equipamentos e avaliação da infraestrutura.</p><strong>Solicitar projeto</strong></a></section>
+</div>
+<div data-page="parceiros" class="area-page" hidden>
+<a class="crumb" href="#inicio">Todas as áreas</a><section class="area-intro"><div><h1>Parceiros</h1><p>A ROVAN é a equipe técnica em campo para quem vende, constrói ou administra imóveis e precisa entregar instalações com qualidade.</p></div><div class="visual"><img src="assets/apresentador-rovan-trena.png" alt="Profissional ROVAN em vistoria" style="object-fit:contain" onerror="this.hidden=true"></div></section>
+<div class="section-head"><h2>Trabalhe com a ROVAN</h2></div>
+<section class="category-grid">
+<article class="category"><h3>Empresas de segurança</h3><p>Implantação, instalações programadas e suporte em campo.</p></article>
+<article class="category"><h3>Construtoras e condomínios</h3><p>Atendimento técnico antes e depois da entrega do imóvel.</p></article>
+<article class="category"><h3>Distribuidores e lojas</h3><p>Instalação como complemento à venda de produtos.</p></article></section>
+<article class="partner"><h2>Conheça a proposta de parceria</h2><p>Conheça as opções de atendimento para lojas, empresas, construtoras e condomínios.</p><a class="action" href="parceria.html" target="_blank" rel="noopener">Abrir página de parceria</a></article>
+</div>
+</main>
+<footer class="footer"><div class="shell"><div><strong>ROVAN</strong><small>Você escolhe. ROVAN instala.</small></div><span>Atendimento no Vale dos Sinos e região.</span></div></footer>
+<script>
+const pages=new Map([...document.querySelectorAll("[data-page]")].map(el=>[el.dataset.page,el]));
+function showPage(){
+  let key;
+  try{key=decodeURIComponent(location.hash.slice(1))||"inicio"}catch{key="inicio"}
+  if(key==="catalogo")key="primeira-mudanca";
+  const current=pages.has(key)?key:"inicio";
+  for(const [id,el] of pages){
+    el.hidden=id!==current;
+    if(id!==current)el.querySelectorAll("video").forEach(video=>video.pause());
+  }
+  document.title=current==="inicio"?"ROVAN — Você escolhe. ROVAN instala.":pages.get(current).querySelector("h1").textContent+" | ROVAN";
+  document.querySelectorAll(".navlinks a").forEach(a=>{if(a.hash==="#"+current)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  window.scrollTo({top:0,behavior:"instant"});
+}
+window.addEventListener("hashchange",showPage);showPage();
+</script>
 </body>
 </html>
