@@ -1,0 +1,5 @@
+br.com.rovan.campo.test.app-core-1.6.1-0 /home/runner/.gradle/caches/8.9/transforms/df117f97eb1554a166d0367994412058/transformed/core-1.6.1/res
+br.com.rovan.campo.test.app-androidTest-1 /home/runner/work/jrovan2017.github.io/jrovan2017.github.io/android-tecnico/app/build/generated/res/resValues/androidTest/debug
+br.com.rovan.campo.test.app-mergeDebugAndroidTestResources-2 /home/runner/work/jrovan2017.github.io/jrovan2017.github.io/android-tecnico/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+br.com.rovan.campo.test.app-mergeDebugAndroidTestResources-3 /home/runner/work/jrovan2017.github.io/jrovan2017.github.io/android-tecnico/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+br.com.rovan.campo.test.app-debugAndroidTest-4 /home/runner/work/jrovan2017.github.io/jrovan2017.github.io/android-tecnico/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

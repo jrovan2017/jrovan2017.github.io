@@ -1,0 +1,68 @@
+# 2026-12-25T11:27:24.028760281Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 1
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "OfflineSmokeTest"
+    test_package: "br.com.rovan.offline"
+    test_method: "opensFromApkAndKeepsRecordsAfterClosing"
+    start_time {
+      seconds: 1798198038
+      nanos: 593000000
+    }
+    end_time {
+      seconds: 1798198043
+      nanos: 384000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/jrovan2017.github.io/jrovan2017.github.io/android-tecnico/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 12/logcat-br.com.rovan.offline.OfflineSmokeTest-opensFromApkAndKeepsRecordsAfterClosing.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/jrovan2017.github.io/jrovan2017.github.io/android-tecnico/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 12/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/jrovan2017.github.io/jrovan2017.github.io/android-tecnico/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 12/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/jrovan2017.github.io/jrovan2017.github.io/android-tecnico/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 12/cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/home/runner/work/jrovan2017.github.io/jrovan2017.github.io/android-tecnico/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 12/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "br.com.rovan.campo.app-debug-11:/drawable_ic_launcher.png.flat",
+        "source": "br.com.rovan.campo.app-main-13:/drawable/ic_launcher.png"
+    },
+    {
+        "merged": "br.com.rovan.campo.app-debug-11:/xml_file_paths.xml.flat",
+        "source": "br.com.rovan.campo.app-main-13:/xml/file_paths.xml"
+    }
+]

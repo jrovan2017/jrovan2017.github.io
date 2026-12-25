@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="br.com.rovan.offline.OfflineSmokeTest" tests="1" failures="0" errors="0" skipped="0" time="5.333" timestamp="2026-12-25T11:27:23" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 12" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="opensFromApkAndKeepsRecordsAfterClosing" classname="br.com.rovan.offline.OfflineSmokeTest" time="4.746" />
+</testsuite>

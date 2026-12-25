@@ -1,0 +1,3 @@
+br.com.rovan.campo.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

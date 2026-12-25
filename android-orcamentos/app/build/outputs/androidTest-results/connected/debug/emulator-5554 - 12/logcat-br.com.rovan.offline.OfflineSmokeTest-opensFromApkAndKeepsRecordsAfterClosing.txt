@@ -1,0 +1,244 @@
+12-25 11:26:59.020  2177  2192 I TestRunner: started: opensFromApkAndKeepsRecordsAfterClosing(br.com.rovan.offline.OfflineSmokeTest)
+12-25 11:26:59.024  2177  2192 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-25 11:26:59.066  2177  2177 D LifecycleMonitor: Lifecycle status change: br.com.rovan.orcamentos.MainActivity@ea0bc7a in: PRE_ON_CREATE
+12-25 11:26:59.066  2177  2177 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-25 11:26:59.075  2177  2196 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 11:26:59.076  2177  2196 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 11:26:59.080  2177  2196 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 11:26:59.081  2177  2177 I WebViewFactory: Loading com.android.webview version 91.0.4472.114 (code 447211456)
+12-25 11:26:59.090   434   434 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-25 11:26:59.091   761   809 D SplashScreenView: Build android.window.SplashScreenView{8557bd3 V.E...... ......ID 0,0-0,0}
+12-25 11:26:59.091   761   809 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-25 11:26:59.091   761   809 D SplashScreenView: Branding: view: android.view.View{523310 G.ED..... ......I. 0,0-0,0 #10204a6 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-25 11:26:59.110  2177  2177 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/webview/lib/x86_64:/product/app/webview/webview.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-25 11:26:59.145   371   462 D goldfish-address-space: claimShared: Ask to claim region [0x3f98dc000 0x3fa0c5000]
+12-25 11:26:59.166   371   462 D goldfish-address-space: claimShared: Ask to claim region [0x3fa0c5000 0x3fa8ae000]
+12-25 11:26:59.229   371   462 D goldfish-address-space: claimShared: Ask to claim region [0x3fa8ae000 0x3fb097000]
+12-25 11:26:59.230  2177  2177 W ovan.orcamento: Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+12-25 11:26:59.230  2177  2177 W ovan.orcamento: Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+12-25 11:26:59.230  2177  2177 W ovan.orcamento: Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+12-25 11:26:59.230  2177  2177 W ovan.orcamento: Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-25 11:26:59.231  2177  2177 W ovan.orcamento: Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-25 11:26:59.272   540   633 I RoleService: Granting default roles...
+12-25 11:26:59.308  2177  2202 I cr_VariationsUtils: Failed reading seed file "/data/user/0/br.com.rovan.orcamentos/app_webview/variations_seed_new"
+12-25 11:26:59.308  2177  2202 I cr_VariationsUtils: Failed reading seed file "/data/user/0/br.com.rovan.orcamentos/app_webview/variations_seed"
+12-25 11:26:59.308  2177  2202 I cr_VariationsUtils: Requesting new seed from IVariationsSeedServer
+12-25 11:26:59.315  2177  2177 I cr_LibraryLoader: Loaded native library version number "91.0.4472.114"
+12-25 11:26:59.315  2177  2177 W ovan.orcamento: Accessing hidden field Ljava/util/Collections$SynchronizedCollection;->mutex:Ljava/lang/Object; (max-target-o, reflection, denied)
+12-25 11:26:59.315  2177  2177 W ovan.orcamento: Accessing hidden field Ljava/util/Collections$SynchronizedCollection;->c:Ljava/util/Collection; (unsupported, reflection, allowed)
+12-25 11:26:59.315  2177  2177 W ovan.orcamento: Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+12-25 11:26:59.315  2177  2177 W ovan.orcamento: Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+12-25 11:26:59.317   351   351 D Zygote  : Forked child process 2203
+12-25 11:26:59.318  2177  2177 I cr_CachingUmaRecorder: Flushed 6 samples from 6 histograms.
+12-25 11:26:59.326  2203  2203 W webview_servic: Unexpected CPU variant for X86 using defaults: x86_64
+12-25 11:26:59.335   855   855 D Zygote  : Forked child process 2209
+12-25 11:26:59.340   446   453 I adbd    : jdwp connection from 2203
+12-25 11:26:59.379  2209  2209 W ocessService0:: Unexpected CPU variant for X86 using defaults: x86_64
+12-25 11:26:59.387  2177  2221 W chromium: [WARNING:dns_config_service_android.cc(153)] Failed to read DnsConfig.
+12-25 11:26:59.390  2203  2203 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10082; state: ENABLED
+12-25 11:26:59.394  2203  2203 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/webview/lib/x86_64:/product/app/webview/webview.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-25 11:26:59.396  2203  2203 V GraphicsEnvironment: ANGLE Developer option for 'com.android.webview' set to: 'default'
+12-25 11:26:59.396  2203  2203 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-25 11:26:59.397  2203  2203 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-25 11:26:59.398  2203  2203 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-25 11:26:59.401   446   453 I adbd    : jdwp connection from 2209
+12-25 11:26:59.414  2209  2209 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 99000; state: ENABLED
+12-25 11:26:59.416   761   895 D EGL_emulation: app_time_stats: avg=8587.45ms min=102.65ms max=17072.26ms count=2
+12-25 11:26:59.424   761   895 D EGL_emulation: app_time_stats: avg=3562.81ms min=14.34ms max=20198.65ms count=6
+12-25 11:26:59.440  2209  2209 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-25 11:26:59.440  2209  2209 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-25 11:26:59.445  2209  2209 I cr_ChildProcessService: Creating new ChildProcessService pid=2209
+12-25 11:26:59.448   175   175 E SELinux : avc:  denied  { find } for pid=2209 uid=99000 name=content_capture scontext=u:r:isolated_app:s0:c512,c768 tcontext=u:object_r:content_capture_service:s0 tclass=service_manager permissive=0
+12-25 11:26:59.461  2177  2177 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10105; state: ENABLED
+12-25 11:26:59.467   540  1209 D ConnectivityService: requestNetwork for uid/pid:10105/2177 activeRequest: null callbackRequest: 41 [NetworkRequest [ REQUEST id=42, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10105 RequestorUid: 10105 RequestorPkg: br.com.rovan.orcamentos] ]] callback flags: 0 priority: 2147483647
+12-25 11:26:59.467   540   701 D ConnectivityService: NetReassign [no changes]
+12-25 11:26:59.468   540   694 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=42, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10105 RequestorUid: 10105 RequestorPkg: br.com.rovan.orcamentos] ]
+12-25 11:26:59.468   540   694 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=42, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10105 RequestorUid: 10105 RequestorPkg: br.com.rovan.orcamentos] ]
+12-25 11:26:59.468   540   694 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=42, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10105 RequestorUid: 10105 RequestorPkg: br.com.rovan.orcamentos] ]
+12-25 11:26:59.477   540   701 D ConnectivityService: NetReassign [no changes]
+12-25 11:26:59.501  2177  2228 W ovan.orcamento: Accessing hidden method Landroid/media/AudioManager;->getOutputLatency(I)I (unsupported, reflection, allowed)
+12-25 11:26:59.503  2177  2228 W cr_media: Requires BLUETOOTH permission
+12-25 11:26:59.521  2177  2253 D HostConnection: createUnique: call
+12-25 11:26:59.522  2177  2253 D HostConnection: HostConnection::get() New Host Connection established 0x7c6ef244cd10, tid 2253
+12-25 11:26:59.526  2177  2177 D LifecycleMonitor: Lifecycle status change: br.com.rovan.orcamentos.MainActivity@ea0bc7a in: CREATED
+12-25 11:26:59.527  2177  2177 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=br.com.rovan.orcamentos.MainActivity@ea0bc7a
+12-25 11:26:59.528  2177  2253 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-25 11:26:59.528  2177  2177 D LifecycleMonitor: Lifecycle status change: br.com.rovan.orcamentos.MainActivity@ea0bc7a in: STARTED
+12-25 11:26:59.528  2177  2177 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=br.com.rovan.orcamentos.MainActivity@ea0bc7a
+12-25 11:26:59.529  2177  2177 D LifecycleMonitor: Lifecycle status change: br.com.rovan.orcamentos.MainActivity@ea0bc7a in: RESUMED
+12-25 11:26:59.529  2177  2177 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=br.com.rovan.orcamentos.MainActivity@ea0bc7a
+12-25 11:26:59.530   176   176 I hwservicemanager: getTransport: Cannot find entry android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default in either framework or device VINTF manifest.
+12-25 11:26:59.532  2177  2253 D EGL_emulation: eglCreateContext: 0x7c6ef24467d0: maj 3 min 0 rcv 3
+12-25 11:26:59.533  2177  2253 D EGL_emulation: eglMakeCurrent: 0x7c6ef24467d0: ver 3 0 (tinfo 0x7c7112782080) (first time)
+12-25 11:26:59.535  2209  2250 I cr_LibraryLoader: Loaded native library version number "91.0.4472.114"
+12-25 11:26:59.547  2203  2259 I cr_VariationsUtils: Scheduling seed download job
+12-25 11:26:59.548   540   567 D ConnectivityService: requestNetwork for uid/pid:1000/540 asUid: 10082 activeRequest: null callbackRequest: 44 [NetworkRequest [ REQUEST id=45, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10082 RequestorUid: 1000 RequestorPkg: android] ]] callback flags: 0 priority: 2147483647
+12-25 11:26:59.548   540   701 D ConnectivityService: NetReassign [no changes]
+12-25 11:26:59.549   540   694 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=45, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10082 RequestorUid: 1000 RequestorPkg: android] ]
+12-25 11:26:59.549   540   694 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=45, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10082 RequestorUid: 1000 RequestorPkg: android] ]
+12-25 11:26:59.549   540   694 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=45, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10082 RequestorUid: 1000 RequestorPkg: android] ]
+12-25 11:26:59.553  2209  2250 W ocessService0:: Accessing hidden field Ljava/util/Collections$SynchronizedCollection;->mutex:Ljava/lang/Object; (max-target-o, reflection, denied)
+12-25 11:26:59.556  2209  2250 W ocessService0:: Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+12-25 11:26:59.556  2209  2250 W ocessService0:: Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+12-25 11:26:59.557  2209  2250 I cr_CachingUmaRecorder: Flushed 1 samples from 1 histograms.
+12-25 11:26:59.564  2177  2253 D EGL_emulation: eglCreateContext: 0x7c6ef24467d0: maj 3 min 0 rcv 3
+12-25 11:26:59.591  2209  2250 W SystemServiceRegistry: No service published for: uimode
+12-25 11:26:59.596   434   440 W ServiceManager: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10105 pid=2177
+12-25 11:26:59.596   434   440 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10105 => denied (134 us)
+12-25 11:26:59.597   434   440 W ServiceManager: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10105 pid=2177
+12-25 11:26:59.597   434   440 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10105 => denied (342 us)
+12-25 11:26:59.597  2177  2194 D HostConnection: createUnique: call
+12-25 11:26:59.598  2177  2194 D HostConnection: HostConnection::get() New Host Connection established 0x7c6ef244ba50, tid 2194
+12-25 11:26:59.611  2177  2194 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-25 11:26:59.614  2177  2194 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-25 11:26:59.616  2177  2194 D EGL_emulation: eglCreateContext: 0x7c6ef244b690: maj 3 min 0 rcv 3
+12-25 11:26:59.618  2177  2194 D EGL_emulation: eglMakeCurrent: 0x7c6ef244b690: ver 3 0 (tinfo 0x7c7112782100) (first time)
+12-25 11:26:59.637   434   440 E HWComposer: getSupportedContentTypes: getSupportedContentTypes failed for display 4619827259835644672: Unsupported (8)
+12-25 11:26:59.637   176   176 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-25 11:26:59.638  2177  2194 I Gralloc4: mapper 4.x is not supported
+12-25 11:26:59.638  2177  2194 D HostConnection: createUnique: call
+12-25 11:26:59.639  2177  2194 D HostConnection: HostConnection::get() New Host Connection established 0x7c6ef244d010, tid 2194
+12-25 11:26:59.640  2177  2194 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-25 11:26:59.640  2177  2194 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3f7ffe000 size 0x2000
+12-25 11:26:59.645   176   176 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.allocator@4.0::IAllocator/default in either framework or device VINTF manifest.
+12-25 11:26:59.645  2177  2194 W Gralloc4: allocator 4.x is not supported
+12-25 11:26:59.647   371   462 D goldfish-address-space: claimShared: Ask to claim region [0x3fb097000 0x3fb880000]
+12-25 11:26:59.653  2177  2194 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-25 11:26:59.660   371   462 D goldfish-address-space: claimShared: Ask to claim region [0x3f8121000 0x3f890a000]
+12-25 11:26:59.661   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f890a000 0x3f90f3000]
+12-25 11:26:59.678  2177  2253 D EGL_emulation: eglCreateContext: 0x7c6ef244b810: maj 3 min 0 rcv 3
+12-25 11:26:59.847   540   570 I ActivityTaskManager: Displayed br.com.rovan.orcamentos/.MainActivity: +802ms
+12-25 11:26:59.853   540   811 W InputManager-JNI: Input channel object '758789f Splash Screen br.com.rovan.orcamentos (client)' was disposed without first being removed with the input manager!
+12-25 11:27:01.317  2177  2194 D EGL_emulation: app_time_stats: avg=384.52ms min=21.77ms max=1382.08ms count=4
+12-25 11:27:01.321  2177  2177 I Choreographer: Skipped 75 frames!  The application may be doing too much work on its main thread.
+12-25 11:27:01.341  2177  2260 I OpenGLRenderer: Davey! duration=1316ms; Flags=0, FrameTimelineVsyncId=735, IntendedVsync=42717442003, Vsync=42717442003, InputEventId=0, HandleInputStart=42717594957, AnimationStart=42717596666, PerformTraversalsStart=42726599845, DrawStart=42726644038, FrameDeadline=42734108669, FrameInterval=42717591463, FrameStartTime=16666666, SyncQueued=42726895878, SyncStart=42726908018, IssueDrawCommandsStart=42726918759, SwapBuffers=44016508898, FrameCompleted=44034226472, DequeueBufferDuration=2476, QueueBufferDuration=204703, GpuCompleted=44034226472, SwapBuffersCompleted=44018751553, DisplayPresentTime=64,
+12-25 11:27:01.403  2177  2189 I OpenGLRenderer: Davey! duration=1291ms; Flags=0, FrameTimelineVsyncId=739, IntendedVsync=42767442001, Vsync=44017441951, InputEventId=0, HandleInputStart=44023317269, AnimationStart=44023320455, PerformTraversalsStart=44024287137, DrawStart=44024372046, FrameDeadline=42800775333, FrameInterval=44023033507, FrameStartTime=16666666, SyncQueued=44024719491, SyncStart=44051837046, IssueDrawCommandsStart=44051859308, SwapBuffers=44076975740, FrameCompleted=44086506682, DequeueBufferDuration=7393082, QueueBufferDuration=131971, GpuCompleted=44086435003, SwapBuffersCompleted=44086506682, DisplayPresentTime=64,
+12-25 11:27:01.682   761   809 D SplashScreenView: Build android.window.SplashScreenView{7015428 V.E...... ......ID 0,0-0,0}
+12-25 11:27:01.682   761   809 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-25 11:27:01.682   761   809 D SplashScreenView: Branding: view: android.view.View{2253541 G.ED..... ......I. 0,0-0,0 #10204a6 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-25 11:27:01.711   351   351 D Zygote  : Forked child process 2277
+12-25 11:27:01.722  2277  2277 I orcamentos.tes: Late-enabling -Xcheck:jni
+12-25 11:27:01.731   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f90f3000 0x3f98dc000]
+12-25 11:27:01.749  2177  2177 D LifecycleMonitor: Lifecycle status change: br.com.rovan.orcamentos.MainActivity@ea0bc7a in: PAUSED
+12-25 11:27:01.749  2177  2177 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=br.com.rovan.orcamentos.MainActivity@ea0bc7a
+12-25 11:27:01.783   434   434 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-25 11:27:01.787  2277  2277 W orcamentos.tes: Unexpected CPU variant for X86 using defaults: x86_64
+12-25 11:27:01.794   446   453 I adbd    : jdwp connection from 2277
+12-25 11:27:01.803   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f98dc000 0x3fa0c5000]
+12-25 11:27:01.837   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3fa0c5000 0x3fa8ae000]
+12-25 11:27:01.840   434   638 D PermissionCache: checking android.permission.READ_FRAME_BUFFER for uid=1000 => granted (468 us)
+12-25 11:27:01.847   371   462 D goldfish-address-space: claimShared: Ask to claim region [0x3fa8ae000 0x3fb097000]
+12-25 11:27:01.868   176   176 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-25 11:27:01.869   540   811 I Gralloc4: mapper 4.x is not supported
+12-25 11:27:01.870   540   811 D HostConnection: createUnique: call
+12-25 11:27:01.870   540   811 D HostConnection: HostConnection::get() New Host Connection established 0x7c6ef246dc50, tid 811
+12-25 11:27:01.871   540   811 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-25 11:27:01.871   540   811 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3f7ffe000 size 0x2000
+12-25 11:27:01.885   540   811 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-25 11:27:01.894   540  2291 D HostConnection: createUnique: call
+12-25 11:27:01.894   540  2291 D HostConnection: HostConnection::get() New Host Connection established 0x7c6ef2477610, tid 2291
+12-25 11:27:01.912   540  2291 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-25 11:27:01.923  2277  2277 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10106; state: ENABLED
+12-25 11:27:01.927   540  2291 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-25 11:27:01.928   761   895 D EGL_emulation: app_time_stats: avg=837.38ms min=147.56ms max=1901.68ms count=3
+12-25 11:27:01.928   540  2291 D EGL_emulation: eglCreateContext: 0x7c6ef244e8d0: maj 3 min 0 rcv 3
+12-25 11:27:01.930   761   895 D EGL_emulation: app_time_stats: avg=1252.86ms min=459.51ms max=2046.22ms count=2
+12-25 11:27:01.930   540  2291 D EGL_emulation: eglMakeCurrent: 0x7c6ef244e8d0: ver 3 0 (tinfo 0x7c70f7358100) (first time)
+12-25 11:27:01.941  2277  2277 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-25 11:27:01.942  2277  2277 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-25 11:27:01.945  2277  2277 W orcamentos.tes: ClassLoaderContext shared library size mismatch. Expected=0, found=2 (PCL[] | PCL[]{PCL[/system/framework/android.test.base.jar*3790657674]#PCL[/system/framework/android.test.mock.jar*3278543460]})
+12-25 11:27:01.957  2277  2277 V GraphicsEnvironment: ANGLE Developer option for 'br.com.rovan.orcamentos.test' set to: 'default'
+12-25 11:27:01.957  2277  2277 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-25 11:27:01.958  2277  2277 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-25 11:27:01.958  2277  2277 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-25 11:27:01.975  2177  2177 D LifecycleMonitor: Lifecycle status change: br.com.rovan.orcamentos.MainActivity@ea0bc7a in: STOPPED
+12-25 11:27:01.975  2177  2177 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=br.com.rovan.orcamentos.MainActivity@ea0bc7a
+12-25 11:27:01.976  2177  2177 D LifecycleMonitor: Lifecycle status change: br.com.rovan.orcamentos.MainActivity@ea0bc7a in: DESTROYED
+12-25 11:27:01.976  2177  2177 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-25 11:27:01.983  2177  2192 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-25 11:27:01.987  2277  2297 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 11:27:01.987  2277  2297 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 11:27:01.999  2277  2297 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 11:27:02.006   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f8121000 0x3f890a000]
+12-25 11:27:02.068   540   811 W InputManager-JNI: Input channel object '70bd210 br.com.rovan.orcamentos/br.com.rovan.orcamentos.MainActivity (client)' was disposed without first being removed with the input manager!
+12-25 11:27:02.075   434   440 W ServiceManager: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10106 pid=2277
+12-25 11:27:02.075   434   440 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10106 => denied (98 us)
+12-25 11:27:02.075   434   440 W ServiceManager: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10106 pid=2277
+12-25 11:27:02.075   434   440 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10106 => denied (41 us)
+12-25 11:27:02.076  2277  2295 D HostConnection: createUnique: call
+12-25 11:27:02.076  2277  2295 D HostConnection: HostConnection::get() New Host Connection established 0x7c6ef2448e10, tid 2295
+12-25 11:27:02.086   761   809 D SplashScreenView: Build android.window.SplashScreenView{444ffc3 V.E...... ......ID 0,0-0,0}
+12-25 11:27:02.086   761   809 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-25 11:27:02.086   761   809 D SplashScreenView: Branding: view: android.view.View{b208040 G.ED..... ......I. 0,0-0,0 #10204a6 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-25 11:27:02.087   540  1047 W InputManager-JNI: Input channel object '40e7e8 Splash Screen br.com.rovan.orcamentos.test (client)' was disposed without first being removed with the input manager!
+12-25 11:27:02.100   434   434 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-25 11:27:02.102   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f890a000 0x3f90f3000]
+12-25 11:27:02.118  2277  2295 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-25 11:27:02.127   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3fb097000 0x3fb880000]
+12-25 11:27:02.134   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f98dc000 0x3fa0c5000]
+12-25 11:27:02.167   176   176 I hwservicemanager: getTransport: Cannot find entry android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default in either framework or device VINTF manifest.
+12-25 11:27:02.170  2277  2295 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-25 11:27:02.171  2277  2295 D EGL_emulation: eglCreateContext: 0x7c6ef2449710: maj 3 min 0 rcv 3
+12-25 11:27:02.175  2277  2295 D EGL_emulation: eglMakeCurrent: 0x7c6ef2449710: ver 3 0 (tinfo 0x7c711605f080) (first time)
+12-25 11:27:02.181   434   637 E HWComposer: getSupportedContentTypes: getSupportedContentTypes failed for display 4619827259835644672: Unsupported (8)
+12-25 11:27:02.181   176   176 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-25 11:27:02.181  2277  2295 I Gralloc4: mapper 4.x is not supported
+12-25 11:27:02.181  2277  2295 D HostConnection: createUnique: call
+12-25 11:27:02.182  2277  2295 D HostConnection: HostConnection::get() New Host Connection established 0x7c6ef244a6d0, tid 2295
+12-25 11:27:02.182  2277  2295 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-25 11:27:02.182  2277  2295 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3f7ffe000 size 0x2000
+12-25 11:27:02.189   176   176 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.allocator@4.0::IAllocator/default in either framework or device VINTF manifest.
+12-25 11:27:02.189  2277  2295 W Gralloc4: allocator 4.x is not supported
+12-25 11:27:02.190   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f90f3000 0x3f98dc000]
+12-25 11:27:02.197  2277  2295 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+12-25 11:27:02.199   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3fa0c5000 0x3fa8ae000]
+12-25 11:27:02.200   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3fd7bb000 0x3fdfa4000]
+12-25 11:27:02.309  2177  2177 D LifecycleMonitor: Lifecycle status change: br.com.rovan.orcamentos.MainActivity@9626d9e in: PRE_ON_CREATE
+12-25 11:27:02.309  2177  2177 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-25 11:27:02.323   540   567 W InputManager-JNI: Input channel object '5253530 br.com.rovan.orcamentos.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-25 11:27:02.337  2177  2177 D LifecycleMonitor: Lifecycle status change: br.com.rovan.orcamentos.MainActivity@9626d9e in: CREATED
+12-25 11:27:02.337  2177  2177 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=br.com.rovan.orcamentos.MainActivity@9626d9e
+12-25 11:27:02.338  2177  2177 D LifecycleMonitor: Lifecycle status change: br.com.rovan.orcamentos.MainActivity@9626d9e in: STARTED
+12-25 11:27:02.338  2177  2177 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=br.com.rovan.orcamentos.MainActivity@9626d9e
+12-25 11:27:02.339  2177  2177 D LifecycleMonitor: Lifecycle status change: br.com.rovan.orcamentos.MainActivity@9626d9e in: RESUMED
+12-25 11:27:02.339  2177  2177 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=br.com.rovan.orcamentos.MainActivity@9626d9e
+12-25 11:27:02.346  2177  2253 D EGL_emulation: eglCreateContext: 0x7c6ef244f050: maj 3 min 0 rcv 3
+12-25 11:27:02.373   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f90f3000 0x3f98dc000]
+12-25 11:27:02.379   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3fa0c5000 0x3fa8ae000]
+12-25 11:27:02.381   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3fd7bb000 0x3fdfa4000]
+12-25 11:27:02.446   540   570 I ActivityTaskManager: Displayed br.com.rovan.orcamentos/.MainActivity: +374ms
+12-25 11:27:02.468   540   550 I system_server: NativeAlloc concurrent copying GC freed 56325(3270KB) AllocSpace objects, 16(1012KB) LOS objects, 49% free, 11MB/22MB, paused 42us total 115.895ms
+12-25 11:27:02.487   540   567 W InputManager-JNI: Input channel object 'ea31e63 Splash Screen br.com.rovan.orcamentos (client)' was disposed without first being removed with the input manager!
+12-25 11:27:02.590   761   809 D SplashScreenView: Build android.window.SplashScreenView{d24a43b V.E...... ......ID 0,0-0,0}
+12-25 11:27:02.590   761   809 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-25 11:27:02.590   761   809 D SplashScreenView: Branding: view: android.view.View{3461758 G.ED..... ......I. 0,0-0,0 #10204a6 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-25 11:27:02.598  2177  2177 D LifecycleMonitor: Lifecycle status change: br.com.rovan.orcamentos.MainActivity@9626d9e in: PAUSED
+12-25 11:27:02.598  2177  2177 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=br.com.rovan.orcamentos.MainActivity@9626d9e
+12-25 11:27:02.615   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f890a000 0x3f90f3000]
+12-25 11:27:02.616   434   434 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-25 11:27:02.659   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f98dc000 0x3fa0c5000]
+12-25 11:27:02.684   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3fb097000 0x3fb880000]
+12-25 11:27:02.685   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3fdfa4000 0x3fe78d000]
+12-25 11:27:02.693   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3fe78d000 0x3fef76000]
+12-25 11:27:02.697   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3fef76000 0x3ff75f000]
+12-25 11:27:02.710   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f4000000 0x3f47e9000]
+12-25 11:27:02.746   540   570 I ActivityTaskManager: Displayed br.com.rovan.orcamentos.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity: +158ms
+12-25 11:27:02.747   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f47e9000 0x3f4fd2000]
+12-25 11:27:02.816   434   434 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-25 11:27:02.851   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f4fd2000 0x3f57bb000]
+12-25 11:27:02.920   540  1047 W InputManager-JNI: Input channel object 'f52c54c Splash Screen br.com.rovan.orcamentos.test (client)' was disposed without first being removed with the input manager!
+12-25 11:27:02.925   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f57bb000 0x3f5fa4000]
+12-25 11:27:02.982   371   397 D goldfish-address-space: claimShared: Ask to claim region [0x3f5fa4000 0x3f678d000]
+12-25 11:27:03.039   540  1209 W InputManager-JNI: Input channel object '74271e4 br.com.rovan.orcamentos.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-25 11:27:03.231   761   770 I ndroid.systemu: NativeAlloc concurrent copying GC freed 112280(5212KB) AllocSpace objects, 13(452KB) LOS objects, 49% free, 8767KB/17MB, paused 19us total 305.869ms
+12-25 11:27:03.241   761   895 D EGL_emulation: app_time_stats: avg=437.68ms min=205.46ms max=625.63ms count=3
+12-25 11:27:03.247   761   895 D EGL_emulation: app_time_stats: avg=439.03ms min=206.06ms max=629.31ms count=3
+12-25 11:27:03.618  2177  2194 D EGL_emulation: app_time_stats: avg=198.77ms min=11.80ms max=1013.86ms count=6
+12-25 11:27:03.622  2177  2177 I Choreographer: Skipped 54 frames!  The application may be doing too much work on its main thread.
+12-25 11:27:03.654  2177  2276 I OpenGLRenderer: Davey! duration=1014ms; Flags=0, FrameTimelineVsyncId=884, IntendedVsync=45317441899, Vsync=45317441899, InputEventId=0, HandleInputStart=45325011023, AnimationStart=45325012868, PerformTraversalsStart=45327959479, DrawStart=45328015240, FrameDeadline=45334108565, FrameInterval=45325008267, FrameStartTime=16666666, SyncQueued=45328244635, SyncStart=45330335137, IssueDrawCommandsStart=45330349243, SwapBuffers=46317528419, FrameCompleted=46334220968, DequeueBufferDuration=2240, QueueBufferDuration=173399, GpuCompleted=46334220968, SwapBuffersCompleted=46319985493, DisplayPresentTime=0,
+12-25 11:27:03.684  2177  2177 D LifecycleMonitor: Lifecycle status change: br.com.rovan.orcamentos.MainActivity@9626d9e in: STOPPED
+12-25 11:27:03.684  2177  2177 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=br.com.rovan.orcamentos.MainActivity@9626d9e
+12-25 11:27:03.687  2177  2177 D LifecycleMonitor: Lifecycle status change: br.com.rovan.orcamentos.MainActivity@9626d9e in: DESTROYED
+12-25 11:27:03.687  2177  2177 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-25 11:27:03.712   540   567 W InputManager-JNI: Input channel object '324d845 br.com.rovan.orcamentos/br.com.rovan.orcamentos.MainActivity (client)' was disposed without first being removed with the input manager!
+12-25 11:27:03.723  2177  2192 I TestRunner: finished: opensFromApkAndKeepsRecordsAfterClosing(br.com.rovan.offline.OfflineSmokeTest)
